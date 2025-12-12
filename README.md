@@ -22,7 +22,6 @@ A **Streamlit-based dashboard** that helps users calculate carbon emissions for 
 - **OpenRouteService (ORS)** – Main route directions API
 - **Pandas** – Data handling
 - **NetworkX** – Graph and network analysis
-- **GeoPandas & PyProj** – Geospatial data processing
 - **Plotly** – Interactive charts and maps
 - **SQLite** – Lightweight database for saved trips
 
